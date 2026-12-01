@@ -12,7 +12,7 @@
   🚀 <b>Open to Summer 2027 SWE internships</b> · New York
 </p>
 
-## About
+## about
 
 ```python
 Brian = {
@@ -27,13 +27,13 @@ Brian = {
 }
 ```
 
-## Tech Stack
+## tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,c,cpp,java,react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb,supabase,pytorch,aws,git,vercel&perline=9" alt="Tech stack">
 </p>
 
-## Experience
+## experience
 
 <table>
   <tr>
@@ -78,7 +78,7 @@ Brian = {
   </tr>
 </table>
 
-## Projects
+## projects
 
 <table>
   <tr>
