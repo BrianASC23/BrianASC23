@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Hi, I'm Brian" width="100%">
+  <img src="./assets/banner.svg" alt="Brian Cao, Software Engineer + Designer" width="100%">
 </p>
 
 ## About
