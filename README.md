@@ -8,6 +8,10 @@
   <a href="mailto:brianc40722@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+<p align="center">
+  🚀 <b>Open to Summer 2027 SWE internships</b> · New York
+</p>
+
 ## About
 
 ```python
@@ -22,6 +26,12 @@ Brian = {
     "fav quote": "If you are feeling disheartened, that you are somehow not enough, set your heart ablaze",
 }
 ```
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,c,cpp,java,react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb,supabase,pytorch,aws,git,vercel&perline=9" alt="Tech stack">
+</p>
 
 ## Experience
 
