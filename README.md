@@ -1,4 +1,6 @@
-# Hi, I'm Brian 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="Hi, I'm Brian" width="100%">
+</p>
 
 ## About
 

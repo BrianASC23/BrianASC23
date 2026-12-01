@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I'm Brian">
+<style>
+.s{fill:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.9}50%{opacity:.15}}
+.rocket{animation:fly 6s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-12px)}}
+.flame{transform-origin:0 0;animation:fl .18s ease-in-out infinite alternate}
+@keyframes fl{from{transform:scale(1,1)}to{transform:scale(.8,1.25)}}
+.trail{animation:tr 6s ease-in-out infinite}
+@keyframes tr{0%,100%{opacity:.5}50%{opacity:.25}}
+.shoot{animation:sh 7s linear infinite;opacity:0}
+@keyframes sh{0%{transform:translate(0,0);opacity:0}3%{opacity:1}12%{transform:translate(-260px,130px);opacity:0}100%{opacity:0}}
+.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<defs>
+<mask id="cres"><rect width="1200" height="300" fill="#fff"/><circle cx="1072" cy="66" r="52" fill="#000"/></mask>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FAEEDA" stop-opacity=".35"/><stop offset="1" stop-color="#FAEEDA" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="18" fill="#042C53"/>
+<circle class="s" cx="673" cy="87" r="1.6" style="animation-delay:2.6s;animation-duration:2.68s"/><circle class="s" cx="1107" cy="58" r="1.3" style="animation-delay:2.33s;animation-duration:4.77s"/><circle class="s" cx="449" cy="29" r="1" style="animation-delay:1.73s;animation-duration:2.67s"/><circle class="s" cx="195" cy="227" r="1" style="animation-delay:3.31s;animation-duration:2.81s"/><circle class="s" cx="467" cy="41" r="2" style="animation-delay:2.34s;animation-duration:2.62s"/><circle class="s" cx="462" cy="33" r="2" style="animation-delay:3.43s;animation-duration:3.22s"/><circle class="s" cx="305" cy="286" r="1" style="animation-delay:2.28s;animation-duration:3.9s"/><circle class="s" cx="380" cy="62" r="2" style="animation-delay:2.28s;animation-duration:2.97s"/><circle class="s" cx="209" cy="290" r="1" style="animation-delay:2.26s;animation-duration:4.05s"/><circle class="s" cx="1026" cy="282" r="1.6" style="animation-delay:3.11s;animation-duration:3.66s"/><circle class="s" cx="938" cy="195" r="1.3" style="animation-delay:0.99s;animation-duration:2.95s"/><circle class="s" cx="509" cy="51" r="2" style="animation-delay:1.2s;animation-duration:3.74s"/><circle class="s" cx="713" cy="239" r="1.3" style="animation-delay:2.44s;animation-duration:2.68s"/><circle class="s" cx="1058" cy="224" r="1" style="animation-delay:3.03s;animation-duration:2.88s"/><circle class="s" cx="1011" cy="225" r="1" style="animation-delay:3.85s;animation-duration:2.69s"/><circle class="s" cx="1152" cy="170" r="1.3" style="animation-delay:2.78s;animation-duration:3.99s"/><circle class="s" cx="944" cy="45" r="1" style="animation-delay:3.78s;animation-duration:3.69s"/><circle class="s" cx="143" cy="41" r="1.3" style="animation-delay:2.59s;animation-duration:4.98s"/><circle class="s" cx="922" cy="155" r="1.6" style="animation-delay:3.55s;animation-duration:3.37s"/><circle class="s" cx="955" cy="191" r="1" style="animation-delay:2.44s;animation-duration:3.73s"/><circle class="s" cx="274" cy="136" r="1.6" style="animation-delay:1.56s;animation-duration:4.68s"/><circle class="s" cx="175" cy="95" r="1.6" style="animation-delay:1.61s;animation-duration:3.19s"/><circle class="s" cx="290" cy="230" r="2" style="animation-delay:1.11s;animation-duration:3.54s"/><circle class="s" cx="482" cy="87" r="1" style="animation-delay:0.7s;animation-duration:3.08s"/><circle class="s" cx="487" cy="16" r="1.6" style="animation-delay:3.32s;animation-duration:2.96s"/><circle class="s" cx="587" cy="12" r="1" style="animation-delay:1.68s;animation-duration:3.42s"/><circle class="s" cx="1169" cy="173" r="1" style="animation-delay:2.76s;animation-duration:3.79s"/><circle class="s" cx="120" cy="243" r="2" style="animation-delay:1.57s;animation-duration:3.5s"/><circle class="s" cx="222" cy="256" r="1.6" style="animation-delay:0.25s;animation-duration:2.67s"/><circle class="s" cx="437" cy="235" r="1" style="animation-delay:0.44s;animation-duration:4.0s"/><circle class="s" cx="219" cy="10" r="2" style="animation-delay:0.61s;animation-duration:2.75s"/><circle class="s" cx="754" cy="23" r="1" style="animation-delay:3.5s;animation-duration:4.04s"/><circle class="s" cx="314" cy="139" r="1.3" style="animation-delay:2.41s;animation-duration:3.69s"/><circle class="s" cx="246" cy="259" r="1.6" style="animation-delay:1.92s;animation-duration:3.28s"/><circle class="s" cx="305" cy="62" r="1.3" style="animation-delay:2.96s;animation-duration:3.7s"/><circle class="s" cx="340" cy="274" r="1" style="animation-delay:0.82s;animation-duration:4.88s"/><circle class="s" cx="750" cy="85" r="2" style="animation-delay:3.66s;animation-duration:4.4s"/><circle class="s" cx="620" cy="56" r="1.3" style="animation-delay:2.07s;animation-duration:4.77s"/><circle class="s" cx="1100" cy="287" r="2" style="animation-delay:1.32s;animation-duration:3.06s"/><circle class="s" cx="419" cy="275" r="1.6" style="animation-delay:1.42s;animation-duration:2.57s"/><circle class="s" cx="67" cy="153" r="1.6" style="animation-delay:1.04s;animation-duration:4.23s"/><circle class="s" cx="715" cy="238" r="1.3" style="animation-delay:3.82s;animation-duration:3.41s"/><circle class="s" cx="461" cy="62" r="1" style="animation-delay:1.88s;animation-duration:3.34s"/><circle class="s" cx="998" cy="10" r="1.6" style="animation-delay:3.64s;animation-duration:3.36s"/><circle class="s" cx="183" cy="71" r="1.6" style="animation-delay:3.13s;animation-duration:4.38s"/><circle class="s" cx="989" cy="101" r="1.6" style="animation-delay:3.16s;animation-duration:3.33s"/><circle class="s" cx="820" cy="247" r="1.6" style="animation-delay:2.97s;animation-duration:2.71s"/><circle class="s" cx="270" cy="24" r="1" style="animation-delay:2.36s;animation-duration:3.66s"/><circle class="s" cx="309" cy="252" r="1.3" style="animation-delay:0.62s;animation-duration:3.87s"/>
+<line class="shoot" x1="980" y1="30" x2="1040" y2="0" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1050" cy="90" r="110" fill="url(#glow)"/>
+<path d="M1040.6 32.8 A58 58 0 1 0 1104.6 109.5 A50 50 0 0 1 1040.6 32.8 Z" fill="#FAEEDA"/>
+<g class="trail"><path d="M70 285 Q 150 250 205 215" stroke="#B5D4F4" stroke-width="3" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/></g>
+<g class="rocket">
+ <g transform="translate(230 195) rotate(45)">
+  <g class="flame"><path d="M-9 34 Q0 68 9 34 Z" fill="#EF9F27"/><path d="M-5 34 Q0 54 5 34 Z" fill="#FAC775"/></g>
+  <path d="M-16 18 L-28 36 L-12 30 Z" fill="#D85A30"/>
+  <path d="M16 18 L28 36 L12 30 Z" fill="#D85A30"/>
+  <path d="M0 -42 C16 -26 18 6 13 34 L-13 34 C-18 6 -16 -26 0 -42 Z" fill="#F1EFE8"/>
+  <path d="M0 -42 C8 -34 12 -26 13 -20 L-13 -20 C-12 -26 -8 -34 0 -42 Z" fill="#D85A30"/>
+  <circle cx="0" cy="0" r="7" fill="#378ADD" stroke="#0C447C" stroke-width="2.5"/>
+  <rect x="-3" y="22" width="6" height="12" rx="2" fill="#D85A30"/>
+ </g>
+</g>
+<text class="t" x="600" y="152" text-anchor="middle" font-size="58" font-weight="700" fill="#ffffff">Hi, I'm Brian</text>
+<text class="t" x="600" y="194" text-anchor="middle" font-size="20" fill="#B5D4F4">aiming for the moon, one system at a time</text>
+</svg>
